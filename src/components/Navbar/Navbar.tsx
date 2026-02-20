@@ -44,7 +44,7 @@ export default async function Navbar() {
 
 
     return <>
-        <nav className="fixed z-50  top-0 inset-x-0 bg-accent/90 shadow py-2">
+        <nav className=" bg-accent/90 shadow py-2">
             <div className="container mx-auto px-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3 font-semibold">
 
                 {/* Logo */}
